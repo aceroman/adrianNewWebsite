@@ -16,6 +16,7 @@
       "items": [
         { "name": "React.js", "icon": "SiReact" },
         { "name": "Node.js", "icon": "SiNodedotjs" },
+        { "name": "Next.js", "icon": "SiNextdotjs" },
         { "name": "Tailwind CSS", "icon": "SiTailwindcss" },
         { "name": "Pandas", "icon": "SiPandas" },
         { "name": "NumPy", "icon": "SiNumpy" },
@@ -32,14 +33,18 @@
         { "name": "RStudio", "icon": "SiRstudioide" },
         { "name": "Google Colab", "icon": "SiGooglecolab" },
         { "name": "Git/Github", "icon": "SiGithub" },
-        { "name": "Tableau", "icon": "SiTableau" }
+        { "name": "Tableau", "icon": "SiTableau" },
+        { "name": "AWS Lambda", "icon": "FiZap" },
+        { "name": "AWS S3", "icon": "FiHardDrive" },
+        { "name": "Cloudflare", "icon": "SiCloudflare" }
       ]
     },
     {
       "category": "Databases",
       "items": [
         { "name": "Microsoft SQL Server", "icon": "/icons/MSSQL-Server.svg" },
-        { "name": "MongoDB", "icon": "SiMongodb" }
+        { "name": "MongoDB", "icon": "SiMongodb" },
+        { "name": "Amazon DynamoDB", "icon": "FiDatabase" }
       ]
     },
     {

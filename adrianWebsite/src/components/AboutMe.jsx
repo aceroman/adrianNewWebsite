@@ -1,5 +1,6 @@
 import React from 'react';
 import Adrian from '../assets/synergyPicture2.jpg'
+import * as Fi from 'react-icons/fi';
 import * as Si from 'react-icons/si';
 import * as Fa from 'react-icons/fa';
 import adrianGrad from '../assets/newAdrian.jpg';
@@ -24,7 +25,7 @@ function AboutMe() {
       return <img src={url} alt={item.name} className="w-4 h-4" aria-hidden />;
     }
 
-    const Icon = Si[item.icon] || Fa[item.icon];
+    const Icon = Si[item.icon] || Fa[item.icon] || Fi[item.icon];
     return Icon ? <Icon className="text-base shrink-0" aria-hidden /> : null;
   };
 

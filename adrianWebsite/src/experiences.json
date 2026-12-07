@@ -57,11 +57,18 @@
     ],
     "professional": [
         {
+            "image": "assets/tableau_DA_Badge2.png",
+            "title": "Salesforce Certified Tableau Data Analyst",
+            "description": "Earned the Salesforce Certified Tableau Data Analyst credential, demonstrating proficiency in data visualization and analysis using Tableau.",
+            "website": "",
+            "website-name": ""
+        },
+        {
             "image": "assets/Synergy2025Pic.png",
             "title": "Synergy Conference 2025",
             "description": "Volunteered for the 2nd Annual Synergy Conference along with Graduate Student Programs",
-            "website":"https://www.synergy-conference.org/",
-            "website-name": "Synergy Conference Website"
+            "website":"",
+            "website-name": ""
         },
         {
             "image": "assets/cybersecurityChallengePic.jpeg",
@@ -89,11 +96,27 @@
             "image": "assets/SynergyGSPPicture.jpg",
             "title": "Synergy Conference 2024",
             "description": "Assisted in the Inagural Synergy Conference with the Graduate Student Programs",
-            "website": "https://www.synergy-conference.org/",
-            "website-name": "Synergy Conference Website"
+            "website": "",
+            "website-name": ""
         }
     ],
     "projects": [
+        {
+            "image": "assets/ops-forecast.png",
+            "title": "MLB Hitter OPS Forecasting",
+            "description": "Developed a machine learning model to predict next-season MLB hitter performance using historical FanGraphs battling data",
+            "website": "",
+            "website-name": "",
+            "skills": ["Python", "Machine Learning", "Pandas", "Scikit-learn", "Predictive Analytics"]
+        },
+        {
+            "image": "assets/gas-tracker.jpeg",
+            "title": "Serverlesss Gas Expense Tracker",
+            "description": "Built a serverless expense tracking system using AWS to manage gas receipts and monitor fuel expenses",
+            "website": "",
+            "website-name": "",
+            "skills": ["AWS", "Serverless", "Python", "DynamoDB","Lambda", "S3"]
+        },
         {
             "image": "assets/soccer-crowds.png",
             "title": "Home Advanatage Bivariate Analysis",
@@ -112,7 +135,7 @@
         },
         {
             "image": "assets/securePasswordImage.png",
-            "title": "Secure Password Management",
+            "title": "ShadowVault",
             "description": "Developed a secured password management system utilizing AES-256 and bcrypt hashing to ensure user security. This project emphasizes robust encryption and secure storage practices. ",
             "website": "",
             "website-name": "",
